@@ -55,6 +55,8 @@ export {
 };
 ```
 
+If you are too lazy to make the theme, just copy this code, paste it to chat gpt and say "i want a theme with these colours" it will be able to make an alright theme
+
 # Upload your theme icon
 
 Go to this directory, and upload an svg of the icon with the name format below:
